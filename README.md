@@ -87,18 +87,14 @@ I enjoy working on:
 ---
 
 ### 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=kemaltt&show_icons=true&theme=cobalt)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kemaltt&layout=compact)
 
-
-### 📊 GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=kemaltt&show_icons=true&theme=cobalt&hide_border=true&cache_seconds=86400" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kemaltt&layout=compact&hide_border=true&cache_seconds=86400" />
-
-
-
-
-
-
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kemaltt/kemaltt/main/profile/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kemaltt/kemaltt/main/profile/stats-light.svg" alt="GitHub stats" height="170" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kemaltt/kemaltt/main/profile/top-langs-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kemaltt/kemaltt/main/profile/top-langs-light.svg" alt="Most used languages" height="170" />
+  </picture>
+</p>
