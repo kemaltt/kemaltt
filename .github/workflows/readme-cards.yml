@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/readme-cards.yml
+      - .github/scripts/languages-card.mjs
 
 permissions:
   contents: write
@@ -48,23 +49,12 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
-      - name: Languages card (dark)
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=github_dark&hide_border=true
-          path: profile/top-langs-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
-
-      - name: Languages card (light)
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=default&hide_border=true
-          path: profile/top-langs-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
+      # The languages card is drawn by our own script: the ready-made one only
+      # looks at the 100 oldest repositories and so misses all recent work.
+      - name: Languages cards (dark and light)
+        run: node .github/scripts/languages-card.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Save the cards
         run: |
