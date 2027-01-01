@@ -1,5 +1,5 @@
-<svg width="300" height="195" viewBox="0 0 300 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Languages, last 3 years: TypeScript 75.6%, JavaScript 21.2%, CSS 2.2%, HTML 0.9%">
-  <title>Languages, last 3 years: TypeScript 75.6%, JavaScript 21.2%, CSS 2.2%, HTML 0.9%</title>
+<svg width="300" height="195" viewBox="0 0 300 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Languages, last 3 years: TypeScript 75.6%, JavaScript 21.3%, CSS 2.2%, HTML 0.9%">
+  <title>Languages, last 3 years: TypeScript 75.6%, JavaScript 21.3%, CSS 2.2%, HTML 0.9%</title>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2F80ED; }
     .name { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #434D58; }
@@ -12,21 +12,21 @@
       <text x="14" y="9" class="name">TypeScript</text>
       <text x="250" y="9" class="value" text-anchor="end">75.6%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#EAEEF2"/>
-      <rect x="0" y="14" width="189.10" height="5" rx="2.5" fill="#3178c6"/>
+      <rect x="0" y="14" width="188.94" height="5" rx="2.5" fill="#3178c6"/>
     </g>
     <g transform="translate(25, 89.8)">
       <circle cx="4" cy="5" r="4" fill="#f1e05a"/>
       <text x="14" y="9" class="name">JavaScript</text>
-      <text x="250" y="9" class="value" text-anchor="end">21.2%</text>
+      <text x="250" y="9" class="value" text-anchor="end">21.3%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#EAEEF2"/>
-      <rect x="0" y="14" width="53.09" height="5" rx="2.5" fill="#f1e05a"/>
+      <rect x="0" y="14" width="53.23" height="5" rx="2.5" fill="#f1e05a"/>
     </g>
     <g transform="translate(25, 121.5)">
       <circle cx="4" cy="5" r="4" fill="#663399"/>
       <text x="14" y="9" class="name">CSS</text>
       <text x="250" y="9" class="value" text-anchor="end">2.2%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#EAEEF2"/>
-      <rect x="0" y="14" width="5.43" height="5" rx="2.5" fill="#663399"/>
+      <rect x="0" y="14" width="5.45" height="5" rx="2.5" fill="#663399"/>
     </g>
     <g transform="translate(25, 153.3)">
       <circle cx="4" cy="5" r="4" fill="#e34c26"/>
