@@ -1,5 +1,5 @@
-<svg width="300" height="195" viewBox="0 0 300 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Languages, last 3 years: TypeScript 75.6%, JavaScript 21.3%, CSS 2.2%, HTML 0.9%">
-  <title>Languages, last 3 years: TypeScript 75.6%, JavaScript 21.3%, CSS 2.2%, HTML 0.9%</title>
+<svg width="300" height="195" viewBox="0 0 300 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Languages, last 3 years: TypeScript 76.7%, JavaScript 20.3%, CSS 2.1%, HTML 0.8%">
+  <title>Languages, last 3 years: TypeScript 76.7%, JavaScript 20.3%, CSS 2.1%, HTML 0.8%</title>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58A6FF; }
     .name { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #C3D1D9; }
@@ -10,29 +10,29 @@
     <g transform="translate(25, 58.0)">
       <circle cx="4" cy="5" r="4" fill="#3178c6"/>
       <text x="14" y="9" class="name">TypeScript</text>
-      <text x="250" y="9" class="value" text-anchor="end">75.6%</text>
+      <text x="250" y="9" class="value" text-anchor="end">76.7%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#21262D"/>
-      <rect x="0" y="14" width="188.94" height="5" rx="2.5" fill="#3178c6"/>
+      <rect x="0" y="14" width="191.64" height="5" rx="2.5" fill="#3178c6"/>
     </g>
     <g transform="translate(25, 89.8)">
       <circle cx="4" cy="5" r="4" fill="#f1e05a"/>
       <text x="14" y="9" class="name">JavaScript</text>
-      <text x="250" y="9" class="value" text-anchor="end">21.3%</text>
+      <text x="250" y="9" class="value" text-anchor="end">20.3%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#21262D"/>
-      <rect x="0" y="14" width="53.23" height="5" rx="2.5" fill="#f1e05a"/>
+      <rect x="0" y="14" width="50.82" height="5" rx="2.5" fill="#f1e05a"/>
     </g>
     <g transform="translate(25, 121.5)">
       <circle cx="4" cy="5" r="4" fill="#663399"/>
       <text x="14" y="9" class="name">CSS</text>
-      <text x="250" y="9" class="value" text-anchor="end">2.2%</text>
+      <text x="250" y="9" class="value" text-anchor="end">2.1%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#21262D"/>
-      <rect x="0" y="14" width="5.45" height="5" rx="2.5" fill="#663399"/>
+      <rect x="0" y="14" width="5.34" height="5" rx="2.5" fill="#663399"/>
     </g>
     <g transform="translate(25, 153.3)">
       <circle cx="4" cy="5" r="4" fill="#e34c26"/>
       <text x="14" y="9" class="name">HTML</text>
-      <text x="250" y="9" class="value" text-anchor="end">0.9%</text>
+      <text x="250" y="9" class="value" text-anchor="end">0.8%</text>
       <rect x="0" y="14" width="250" height="5" rx="2.5" fill="#21262D"/>
-      <rect x="0" y="14" width="2.15" height="5" rx="2.5" fill="#e34c26"/>
+      <rect x="0" y="14" width="2.00" height="5" rx="2.5" fill="#e34c26"/>
     </g>
 </svg>
